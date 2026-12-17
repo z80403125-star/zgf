@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Деньги студента</title>
+  <title>Жизнь студента</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -12,8 +12,8 @@
       <a class="logo" href="index.html">Жизнь студента</a>
       <button class="menu-button" id="menuButton">Меню</button>
       <nav class="nav" id="mainMenu">
-        <a href="index.html">Главная</a>
-        <a class="active" href="budget.html">Деньги</a>
+        <a class="active" href="index.html">Главная</a>
+        <a href="budget.html">Деньги</a>
         <a href="food.html">Еда</a>
         <a href="study.html">Учёба</a>
         <a href="hostel.html">Дом студентов</a>
@@ -22,36 +22,27 @@
     </div>
   </header>
 
-  <main class="container section">
-    <h1>Деньги на месяц</h1>
-    <p class="page-description">Вот пример: студент получил 8 000 тенге. Тенге — это деньги Казахстана.</p>
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <div>
+          <p class="hello">Добро пожаловать!</p>
+          <h1>Жизнь студента</h1>
+          <p class="hero-text">Полезные советы про учёбу, бюджет, еду и отдых.</p>
+          <a class="button" href="study.html">Перейти к учёбе</a>
+        </div>
+        <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1000&q=80" alt="Студенты в университете">
+      </div>
+    </section>
 
-    <div class="budget-layout">
-      <section class="card">
-        <h2>На что ушли деньги?</h2>
-        <p>Еда: 3 500 тенге</p>
-        <p>Дорога: 1 200 тенге</p>
-        <p>Жильё: 1 800 тенге</p>
-        <p>Другое: 700 тенге</p>
-        <p><strong>Всего: 7 200 тенге</strong></p>
-      </section>
-
-      <section class="card result-card">
-        <h2>Сколько осталось?</h2>
-        <p>Было 8 000 тенге.</p>
-        <p>Потратили 7 200 тенге.</p>
-        <p class="big-result">8 000 − 7 200 = 800</p>
-        <h2>тенге</h2>
-        <p>Столько осталось.</p>
-      </section>
-    </div>
-
-    <section class="section">
-      <h2>Как тратить меньше</h2>
+    <section class="container section">
+      <h2>О чём этот сайт?</h2>
       <div class="cards">
-        <article class="card"><h3>Готовь дома</h3><p>Домашняя еда часто дешевле.</p></article>
-        <article class="card"><h3>Ищи скидки</h3><p>Скидка помогает заплатить меньше.</p></article>
-        <article class="card"><h3>Пиши список</h3><p>Запиши, что нужно купить.</p></article>
+        <article class="card"><h3><a href="budget.html">Деньги</a></h3><p>Планируй расходы и учись экономить.</p></article>
+        <article class="card"><h3><a href="food.html">Еда</a></h3><p>Простые блюда и идеи для недорогого питания.</p></article>
+        <article class="card"><h3><a href="study.html">Учёба</a></h3><p>Расписание занятий и список заданий.</p></article>
+        <article class="card"><h3><a href="hostel.html">Дом студентов</a></h3><p>Советы для комфортной жизни в общежитии.</p></article>
+        <article class="card"><h3><a href="fun.html">Отдых</a></h3><p>Идеи, как провести свободное время.</p></article>
       </div>
     </section>
   </main>
